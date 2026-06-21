@@ -8,6 +8,7 @@ This started to happen in [packer-plugin-qemu 1.1.5](https://github.com/hashicor
 
 This is related with:
 
+* [hashicorp/packer-plugin-qemu/issues#246](https://github.com/hashicorp/packer-plugin-qemu/issues/246)
 * [hashicorp/packer#13483](https://github.com/hashicorp/packer/issues/13483)
 
 # Usage (Ubuntu 24.04)
